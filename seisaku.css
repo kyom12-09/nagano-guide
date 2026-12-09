@@ -1,0 +1,147 @@
+h1{
+    text-align:center;
+}
+
+.hero{
+    background: linear-gradient(135deg,#1769aa,#75b8d8);
+    color:white; text-align:center; padding: 65px 20px;
+}
+
+section{
+     text-align:center;
+}
+
+nav{
+    text-align:center; 
+}
+
+nav a{
+    margin: 0 15px; 
+}
+
+.slideshow{
+    width: 60%;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.slide{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    z-index: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.slide.active{
+    opacity: 1;
+    z-index: 1;
+}
+
+main{
+    background-color: #daeffa;
+}
+
+.spots{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240,1fr));
+    gap: 20px;
+}
+
+.card{
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #00000010;
+    width: 80%;
+    margin:auto
+}
+
+.card img{
+    width: 60%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.card-content{
+    padding: 18px;
+}
+
+.card h3{
+    margin-top: 0;
+    color: #1769aa;
+}
+
+.card a{
+    display: inline-block;
+    color: #1769aa;
+    font-weight: bold;
+}
+
+
+footer{
+    text-align:center; padding: 20px; 
+    background: #263746; color: white; 
+}
+
+/*img{
+    width: 100%; height: 300px; object-fit: cover;
+    max-width: 600px; display: block; margin-left: auto; 
+}*/
+
+.recommend{
+    background-color: #f0f5f8;
+    padding: 60px 20px;
+    text-align: center;
+
+}
+
+.recommend h2{
+    color: #245b78;
+    border-bottom: none;
+    margin-bottom: 15px;
+}
+
+.recommend-text{
+    color: #555555;
+    margin-bottom: 35px;
+}
+
+.recommend-list{
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.recommend-item{
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.recommend-item h3{
+    color:#245b78;
+    margin-bottom: 15px;
+}
+
+.recommend-item p{
+    color: #555555;
+    line-height-step: 1.8;
+    margin: 0;
+}
+
+@media (max-width: 600px){
+    .recommend-list{
+        grid-template-columns: 1fr;
+    }
+}
